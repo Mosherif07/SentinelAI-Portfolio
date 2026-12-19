@@ -1,0 +1,40 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Evidence and screenshots
+evidence/*
+screenshots/*
+!evidence/.gitkeep
+!screenshots/.gitkeep
+
+# React
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# IDE and system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.tmp
